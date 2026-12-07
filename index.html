@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Lex & Orden: asesoría penal e investigación privada.">
-  <title>Lex & Orden | Asesoría penal e investigación privada</title>
+  <title>Lex & Orden </title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     html { scroll-behavior: smooth; }
@@ -49,5 +49,63 @@
       </figure>
 
     </section>
+    <section id="servicios" aria-labelledby="titulo-servicios" class="bg-slate-950 py-12">
+      <div class="max-w-5xl mx-auto px-5">
+
+        <header class="text-center">
+          <p class="text-yellow-400 text-xs">ESPECIALIDADES</p>
+          <h2 id="titulo-servicios" class="text-2xl font-bold mt-1">Áreas de Práctica y Peritaje</h2>
+          <p class="text-gray-400 text-sm mt-2">Cuatro pilares fundamentales con atención personalizada y seguimiento continuo.</p>
+        </header>
+
+        <ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+          <li>
+            <article class="h-full bg-slate-800 border border-slate-700 rounded-lg p-4">
+              <img src="assets/icons/courthouse.png" alt="Icono de tribunal" width="64" height="64" class="img-fondo w-16 h-16 rounded-lg">
+              <h3 class="font-bold mt-3">Litigio en Tribunales</h3>
+              <p class="text-gray-400 text-xs mt-1">Representación técnica en audiencias, recursos de apelación y defensa constitucional.</p>
+            </article>
+          </li>
+
+          <li>
+            <article class="h-full bg-slate-800 border border-slate-700 rounded-lg p-4">
+              <img src="assets/icons/detective.png" alt="Icono de detective" width="64" height="64" class="img-fondo w-16 h-16 rounded-lg">
+              <h3 class="font-bold mt-3">Investigación Privada</h3>
+              <p class="text-gray-400 text-xs mt-1">Recolección lícita de pruebas, reconstrucción de hechos y análisis documental.</p>
+            </article>
+          </li>
+
+          <li>
+            <article class="h-full bg-slate-800 border border-slate-700 rounded-lg p-4">
+              <img src="assets/icons/policeman.png" alt="Icono de policía" width="64" height="64" class="img-fondo w-16 h-16 rounded-lg">
+              <h3 class="font-bold mt-3">Auditoría Policial</h3>
+              <p class="text-gray-400 text-xs mt-1">Revisión de cadenas de custodia, actas de detención y cumplimiento de protocolos.</p>
+            </article>
+          </li>
+
+          <li>
+            <article class="h-full bg-slate-800 border border-slate-700 rounded-lg p-4">
+              <img src="assets/icons/handcuffs.png" alt="Icono de esposas" width="64" height="64" class="img-fondo w-16 h-16 rounded-lg">
+              <h3 class="font-bold mt-3">Defensa Penal Urgente</h3>
+              <p class="text-gray-400 text-xs mt-1">Asistencia inmediata ante detenciones, medidas cautelares y procesos penales.</p>
+            </article>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+     <section id="galeria" aria-labelledby="titulo-galeria" class="py-12">
+      <div class="max-w-2xl mx-auto px-5">
+
+        <header class="text-center">
+          <p class="text-yellow-400 text-xs">RECORRIDO VISUAL</p>
+          <h2 id="titulo-galeria" class="text-2xl font-bold mt-1">Nuestros Recursos en Acción</h2>
+          <p class="text-gray-400 text-sm mt-2">Desliza entre los cuatro ejes operativos con los controles del carrusel.</p>
+        </header>
+
+        <div class="bg-slate-800 border border-slate-700 rounded-xl p-5 mt-8 flex items-center gap-3" role="group" aria-roledescription="carrusel" aria-label="Recursos">
+          <button type="button" onclick="cambiarSlide(-1)" aria-label="Anterior" class="bg-slate-900 w-8 h-8 rounded-full shrink-0">‹</button>
+          <figure class="flex-1 flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left" aria-live="polite">
+            <img id="slide-imagen" src="assets/icons/courthouse.png" alt="Sede judicial" width="200" height="150" class="img-fondo w-[200px] h-[150px] rounded-lg shrink-0">
 </body>
 </html>
