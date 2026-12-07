@@ -227,11 +227,37 @@
           <p class="text-yellow-400 text-xs">CONTACTO DIRECTO</p>
           <h2 id="titulo-contacto" class="text-2xl font-bold mt-1">Agenda una evaluación confidencial</h2>
           <p class="text-gray-300 text-sm mt-3">Cuéntanos brevemente tu situación. Nuestro equipo responderá con absoluta reserva y orientación inicial.</p>
-
           <address class="not-italic text-gray-300 text-sm mt-4">
             <ul class="space-y-2">
               <li>Atención personalizada 24/7</li>
               <li><a href="mailto:contacto@lexyorden.ejemplo" class="hover:text-white">contacto@lexyorden.ejemplo</a></li>
               <li><a href="tel:+525500000000" class="hover:text-white">+52 55 0000 0000</a></li>
+              </ul>
+          </address>
+        </div>
+        <form class="md:w-1/2 bg-slate-800 border border-slate-700 rounded-xl p-5" onsubmit="enviarFormulario(event)">
+          <label for="nombre" class="block text-xs font-bold">Nombre completo</label>
+          <input id="nombre" name="nombre" type="text" required autocomplete="name" placeholder="Ej. Ana Martínez" class="w-full bg-slate-900 border border-slate-700 rounded px-3 py-2 text-sm mt-1 mb-3">
+          <label for="correo" class="block text-xs font-bold">Correo electrónico</label>
+          <input id="correo" name="correo" type="email" required autocomplete="email" placeholder="ana@correo.com" class="w-full bg-slate-900 border border-slate-700 rounded px-3 py-2 text-sm mt-1 mb-3">
+          <label for="caso" class="block text-xs font-bold">Resumen del caso</label>
+          <textarea id="caso" name="caso" rows="4" required placeholder="Describe brevemente tu consulta..." class="w-full bg-slate-900 border border-slate-700 rounded px-3 py-2 text-sm mt-1 mb-3"></textarea>
+          <button type="submit" class="w-full bg-yellow-500 hover:bg-yellow-400 text-black text-sm font-bold py-2 rounded">Enviar consulta</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-slate-800 py-6">
+    <div class="max-w-5xl mx-auto px-5 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-gray-400">
+      <p class="font-bold text-white">Lex & Orden</p>
+      <p><small>Créditos de iconos: Hilmy Abiyyu A. en Flaticon</small></p>
+      <ul class="flex gap-3">
+        <li><a href="#"><img src="assets/icons/instagram.svg" alt="Instagram" width="24" height="24" class="img-fondo w-6 h-6 rounded-full"></a></li>
+        <li><a href="#"><img src="assets/icons/whatsapp.svg" alt="WhatsApp" width="24" height="24" class="img-fondo w-6 h-6 rounded-full"></a></li>
+        <li><a href="mailto:contacto@lexyorden.ejemplo"><img src="assets/icons/envelope.svg" alt="Correo" width="24" height="24" class="img-fondo w-6 h-6 rounded-full"></a></li>
+      </ul>
+    </div>
+  </footer>
+
 </body>
 </html>
